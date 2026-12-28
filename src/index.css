@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --bg:#07152e; --fg:#dbe9ff; --dim:#7f9ccc; --a:#4cb5ff; --b:#8ff0ff; }
+:root[data-theme="green"] { --bg:#04120a; --fg:#b6f5c6; --dim:#5fa877; --a:#39ff88; --b:#e6ff7a; }
+:root[data-theme="amber"] { --bg:#170f03; --fg:#ffd999; --dim:#b08a4f; --a:#ffb000; --b:#fff0c2; }
+:root[data-theme="neon"]   { --bg:#000000; --fg:#39ff14; --dim:#22a80c; --a:#00ffc8; --b:#f7ff3c; }
+:root[data-theme="ruby"]   { --bg:#17040a; --fg:#ffd9de; --dim:#c07a86; --a:#ff4d6d; --b:#ffb3a7; }
+:root[data-theme="violet"] { --bg:#100a1f; --fg:#e6dcff; --dim:#9785c4; --a:#b388ff; --b:#ff9be8; }
+:root[data-theme="blood"]     { --bg:#120203; --fg:#f2caca; --dim:#a86a6a; --a:#ff3b3b; --b:#ff8f6b; }
+:root[data-theme="cobalt"]    { --bg:#002240; --fg:#ffffff; --dim:#7ea6c9; --a:#ffc600; --b:#80ffbb; }
+:root[data-theme="corporate"] { --bg:#f5f7fa; --fg:#1f2937; --dim:#5b6472; --a:#1d4ed8; --b:#0f766e; }
+:root[data-theme="cosmic"]    { --bg:#0b0624; --fg:#e4e0ff; --dim:#8f88c0; --a:#c792ff; --b:#5ce1e6; }
+:root[data-theme="dark"]      { --bg:#0a0a0a; --fg:#e5e5e5; --dim:#8a8a8a; --a:#ffffff; --b:#bdbdbd; }
+:root[data-theme="dracula"]   { --bg:#282a36; --fg:#f8f8f2; --dim:#8b9bd0; --a:#bd93f9; --b:#ff79c6; }
+:root[data-theme="forest"]    { --bg:#0f1f17; --fg:#d8ead9; --dim:#7fa086; --a:#7bd88f; --b:#e0c67a; }
+:root[data-theme="gruvbox"]   { --bg:#282828; --fg:#ebdbb2; --dim:#a89984; --a:#b8bb26; --b:#fabd2f; }
+:root[data-theme="hacker"]    { --bg:#000000; --fg:#00d936; --dim:#00801f; --a:#00ff41; --b:#b6ffc4; }
+:root[data-theme="iceberg"]   { --bg:#161821; --fg:#c6c8d1; --dim:#7b82a6; --a:#84a0c6; --b:#89b8c2; }
+:root[data-theme="light"]     { --bg:#ffffff; --fg:#111827; --dim:#6b7280; --a:#0369a1; --b:#9a3412; }
+:root[data-theme="matrix"]    { --bg:#020a02; --fg:#8cff9c; --dim:#3f8f4b; --a:#00ff66; --b:#ccffd6; }
+:root[data-theme="monokai"]   { --bg:#272822; --fg:#f8f8f2; --dim:#a59f85; --a:#a6e22e; --b:#f92672; }
+:root[data-theme="nord"]      { --bg:#2e3440; --fg:#eceff4; --dim:#97a3bb; --a:#88c0d0; --b:#ebcb8b; }
+:root[data-theme="pirate"]    { --bg:#1b120a; --fg:#ead9b5; --dim:#a08c68; --a:#d9a441; --b:#c8553d; }
+:root[data-theme="pride"]     { --bg:#17121f; --fg:#ffffff; --dim:#a99fbd; --a:#ff5da2; --b:#ffd93d; }
+:root[data-theme="retro"]     { --bg:#2b1d0e; --fg:#f4d9a6; --dim:#b3915f; --a:#ff8c42; --b:#6fd1b5; }
+:root[data-theme="solarized"] { --bg:#002b36; --fg:#a7b5b5; --dim:#6c858d; --a:#2aa198; --b:#b58900; }
+:root[data-theme="sunset"]    { --bg:#2a1030; --fg:#ffe3d3; --dim:#bd8a9c; --a:#ff7e5f; --b:#feb47b; }
+:root[data-theme="tokyo"]     { --bg:#1a1b26; --fg:#c0caf5; --dim:#7a83ad; --a:#7aa2f7; --b:#bb9af7; }
+:root[data-theme="ubuntu"]    { --bg:#300a24; --fg:#eeeeec; --dim:#b39aac; --a:#8ae234; --b:#e95420; }
+body { @apply bg-bg text-fg font-mono; }
+a { @apply text-accent underline; }
