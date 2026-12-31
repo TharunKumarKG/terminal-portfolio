@@ -19,7 +19,7 @@ export function startMatrix(theme) {
   document.activeElement?.blur();
 
   const ctx = canvas.getContext("2d");
-  const chars = "アイウエオカキクケコサシスセソタチツテトABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789";
+  const chars = "アイウエオカキクケコサシスセソタチツテトABCDEFGHIJKLMNOPQRSTUVWXYZ!#$%&'()*+,-./:;<=>?@[\]^_`{|}~0123456789010101010101010101010101010101010101010101010101010101010101010101010101";
   const size = 16;
   let drops = [];
 
